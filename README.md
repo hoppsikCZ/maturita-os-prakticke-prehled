@@ -4,7 +4,7 @@
 
 1. **Vytvořit symbolický link na adresář nebo soubor** - `ln -s`
 2. **Vypsat všechny běžící procesy uživatele user1** - `ps aux | grep user1`
-3. **Zjistěte které síťové služby a porty využívá počítač** = `netstat`, `ss`
+3. **Zjistěte které síťové služby a porty využívá počítač** = `netstat -tulpn`, `ss -tulpn`
 4. **Zastavte všechny běžící služby uživatele.** - `sudo systemctl stop user@$(id -u <username>).service`, pro zastavování jednotlivých služeb - `sudo systemctl stop služba`
 5. **Restartujte nějakou službu každou např. hodinu** - využít `crontab`
 6. **Vytvořit adresář a dát mu práva** - `chmod`, popřípadě `facl`
